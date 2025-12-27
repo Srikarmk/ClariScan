@@ -27,23 +27,6 @@ Datadog Dashboard → Observability & Alerts
 Cloud Run → Deployment
 ```
 
-## 📦 Project Structure
-
-```
-radiology-ai/
-├── backend/
-│   ├── main.py
-│   ├── gemini.py
-│   ├── elevenlabs_tts.py
-│   ├── datadog_logger.py
-│   ├── models.py
-│   ├── Dockerfile
-│   ├── .env
-├── frontend/
-│   ├── app.py
-├── requirements.txt
-└── README.md
-```
 
 ## 🔧 Environment Variables
 
@@ -54,6 +37,7 @@ GEMINI_API_KEY=your_key
 ELEVENLABS_API_KEY=your_key
 DATADOG_API_KEY=your_key
 DATADOG_APP_KEY=your_key
+DATADOG_SITE=your_server
 ```
 
 ## ▶️ Running Locally
